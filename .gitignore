@@ -1,0 +1,7 @@
+cat > .gitignore << 'EOF'
+node_modules/
+.env
+build/
+.DS_Store
+SETUP_GUIDE.md
+EOF
